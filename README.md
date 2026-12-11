@@ -16,6 +16,7 @@ The objective is to understand fundamental Machine Learning concepts through pra
 | `Linear_Regression.ipynb` | Simple Linear Regression using the Least Squares Method and visualization |
 | `Multiple_Linear_Regression.ipynb` | Multiple Linear Regression using Scikit-learn |
 | `wine_cleaned.csv` | Cleaned Wine Dataset |
+| `wine.data` | Original Wine Dataset used for data cleaning and preprocessing |
 
 ## Projects and Implementations
 
